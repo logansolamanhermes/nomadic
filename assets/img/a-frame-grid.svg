@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
+<rect width="1600" height="900" fill="#D6CCC2"/>
+<!-- deep-skin-frame -->
+<line x1="40" y1="26" x2="1560" y2="26" stroke="#FCA311" stroke-width="2" stroke-dasharray="10 8"/><line x1="40" y1="874" x2="1560" y2="874" stroke="#14213D" stroke-width="1" stroke-dasharray="10 8" opacity="0.5"/><circle cx="80" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="265" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="450" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="635" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="820" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="1005" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="1190" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="1375" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="1560" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/>
+<line x1="40" y1="26" x2="1560" y2="26" stroke="#FCA311" stroke-width="2" stroke-dasharray="10 8"/><line x1="40" y1="874" x2="1560" y2="874" stroke="#14213D" stroke-width="1" stroke-dasharray="10 8" opacity="0.5"/><circle cx="80" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="265" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="450" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="635" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="820" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="1005" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="1190" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="1375" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/><circle cx="1560" cy="26" r="5" fill="#FCA311" stroke="#14213D" stroke-width="1.5"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#FCA311">FIG 03.2 — A FRAME GRID · SPECIMEN</text>
+<path d="M 90 250 L 160 150 L 230 250" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="118" y1="210" x2="202" y2="210" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 330 250 L 400 150 L 470 250" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="358" y1="210" x2="442" y2="210" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 570 250 L 640 150 L 710 250" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="598" y1="210" x2="682" y2="210" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 810 250 L 880 150 L 950 250" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="838" y1="210" x2="922" y2="210" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 1050 250 L 1120 150 L 1190 250" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="1078" y1="210" x2="1162" y2="210" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 1290 250 L 1360 150 L 1430 250" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="1318" y1="210" x2="1402" y2="210" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 210 390 L 280 290 L 350 390" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="238" y1="350" x2="322" y2="350" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 450 390 L 520 290 L 590 390" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="478" y1="350" x2="562" y2="350" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 690 390 L 760 290 L 830 390" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="718" y1="350" x2="802" y2="350" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 930 390 L 1000 290 L 1070 390" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="958" y1="350" x2="1042" y2="350" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 1170 390 L 1240 290 L 1310 390" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="1198" y1="350" x2="1282" y2="350" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 1410 390 L 1480 290 L 1550 390" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="1438" y1="350" x2="1522" y2="350" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 90 530 L 160 430 L 230 530" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="118" y1="490" x2="202" y2="490" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 330 530 L 400 430 L 470 530" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="358" y1="490" x2="442" y2="490" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 570 530 L 640 430 L 710 530" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="598" y1="490" x2="682" y2="490" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 810 530 L 880 430 L 950 530" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="838" y1="490" x2="922" y2="490" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 1050 530 L 1120 430 L 1190 530" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="1078" y1="490" x2="1162" y2="490" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 1290 530 L 1360 430 L 1430 530" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="1318" y1="490" x2="1402" y2="490" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 210 670 L 280 570 L 350 670" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="238" y1="630" x2="322" y2="630" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 450 670 L 520 570 L 590 670" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="478" y1="630" x2="562" y2="630" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 690 670 L 760 570 L 830 670" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="718" y1="630" x2="802" y2="630" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 930 670 L 1000 570 L 1070 670" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="958" y1="630" x2="1042" y2="630" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 1170 670 L 1240 570 L 1310 670" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="1198" y1="630" x2="1282" y2="630" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 1410 670 L 1480 570 L 1550 670" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="1438" y1="630" x2="1522" y2="630" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 90 810 L 160 710 L 230 810" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="118" y1="770" x2="202" y2="770" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 330 810 L 400 710 L 470 810" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="358" y1="770" x2="442" y2="770" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 570 810 L 640 710 L 710 810" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="598" y1="770" x2="682" y2="770" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 810 810 L 880 710 L 950 810" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="838" y1="770" x2="922" y2="770" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 1050 810 L 1120 710 L 1190 810" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="1078" y1="770" x2="1162" y2="770" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<path d="M 1290 810 L 1360 710 L 1430 810" fill="none" stroke="#14213D" stroke-width="1" opacity="0.12"/>
+<line x1="1318" y1="770" x2="1402" y2="770" stroke="#FCA311" stroke-width="1" opacity="0.5"/>
+<text x="64" y="860" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#5A5A52" text-anchor="start" font-weight="400">0.5 PT A-FRAME GRIDS · 10–14% OPACITY · FRAMES IMPLY A SHELTER · FRAMES BEHIND TYPE</text>
+<circle cx="800" cy="300" r="90" fill="#D6CCC2" stroke="#14213D" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M 757 343 L 800 257 L 843 343" fill="none" stroke="#14213D" stroke-width="7" stroke-linejoin="round"/><line x1="775" y1="309" x2="825" y2="309" stroke="#FCA311" stroke-width="5"/>
+<text x="800" y="420" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#14213D" text-anchor="middle" font-weight="400">CLEAR FIELD — 1 A-FRAME-WIDTH</text>
+</svg>
